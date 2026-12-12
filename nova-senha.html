@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AutoPost — nova senha</title>
+<style>
+body{margin:0;background:#0E1015;color:#ECEEF4;font-family:system-ui,Segoe UI,Helvetica,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center}
+.c{background:#1A1D26;border:1px solid #2B3040;border-radius:16px;padding:28px;width:min(380px,90vw)}
+h1{font-size:22px;margin:0 0 6px}p{color:#8C93A8;font-size:14px;margin:0 0 16px}
+label{font-size:13px;font-weight:600;display:block;margin:12px 0 4px}
+input{width:100%;box-sizing:border-box;padding:11px;border-radius:10px;border:1px solid #2B3040;background:#232733;color:#ECEEF4;font-size:15px}
+button{width:100%;margin-top:18px;padding:12px;border:0;border-radius:10px;background:#EC4899;color:#fff;font-size:15px;font-weight:700;cursor:pointer}
+button:disabled{opacity:.6}#m{margin-top:14px;font-size:14px}
+</style></head><body><div class="c">
+<h1>Criar senha nova</h1><p>Conta AutoPost</p>
+<div id="f"><label>Senha nova (mínimo 6)</label><input id="s1" type="password" autocomplete="new-password">
+<label>Repita a senha</label><input id="s2" type="password" autocomplete="new-password">
+<button id="b">Salvar senha</button></div><div id="m"></div></div>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script>
+const URL_SB="https://iytqwmxtiiqpxyfsejeu.supabase.co", CHAVE="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Iml5dHF3bXh0aWlxcHh5ZnNlamV1Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTcwNjc4MTgsImV4cCI6MjExMjY0MzgxOH0.kXF9_09YaHJIYldAl0GDYmX_7NHHb97_84tPaaag1P0";
+const sb=supabase.createClient(URL_SB,CHAVE,{auth:{flowType:"implicit",detectSessionInUrl:true,persistSession:false}});
+const m=document.getElementById("m"),b=document.getElementById("b");
+const msg=(t,c)=>{m.textContent=t;m.style.color=c||"#8C93A8"};
+const h=new URLSearchParams(location.hash.slice(1));
+if(h.get("error_description")){msg("Esse link venceu ou já foi usado. No AutoPost, peça um link novo em “Esqueci a senha”.","#FCA5A5");document.getElementById("f").style.display="none"}
+b.onclick=async()=>{
+  const s1=document.getElementById("s1").value,s2=document.getElementById("s2").value;
+  if(s1.length<6)return msg("A senha precisa ter pelo menos 6 caracteres.","#FCA5A5");
+  if(s1!==s2)return msg("As duas senhas estão diferentes.","#FCA5A5");
+  b.disabled=true;msg("Salvando…");
+  const {data}=await sb.auth.getSession();
+  if(!data.session){b.disabled=false;return msg("Link inválido ou vencido. Peça um link novo no AutoPost.","#FCA5A5")}
+  const {error}=await sb.auth.updateUser({password:s1});
+  if(error){b.disabled=false;return msg("Não deu: "+error.message,"#FCA5A5")}
+  document.getElementById("f").style.display="none";
+  msg("✅ Senha trocada! Volte ao AutoPost e entre com o seu usuário e a senha nova.","#22C55E");
+};
+</script></body></html>
