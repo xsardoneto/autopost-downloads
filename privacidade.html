@@ -1,0 +1,96 @@
+<!DOCTYPE html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Política de Privacidade / Privacy Policy — AutoPost</title><style>body{font-family:system-ui,sans-serif;max-width:760px;margin:40px auto;padding:0 18px;line-height:1.6;color:#222}
+h1{color:#1f6aa5}h2{margin-top:28px}footer{margin-top:50px;font-size:13px;color:#777;border-top:1px solid #ddd;padding-top:10px}a{color:#1f6aa5}
+.lang{margin:10px 0 24px}.lang a{margin-right:12px}hr{margin:48px 0;border:0;border-top:2px solid #eee}</style></head><body>
+<div class="lang"><a href="#pt">🇧🇷 Português</a><a href="#en">🇺🇸 English</a></div>
+
+<section id="pt" lang="pt-BR">
+<h1>Política de Privacidade</h1><p><em>Última atualização: 13/12/2026</em></p>
+<p>Esta política explica como o AutoPost (aplicativo para Windows e Android) trata dados ao ser usado para publicar e acompanhar conteúdo no YouTube, Instagram e TikTok.</p>
+
+<h2>1. Quais dados usamos</h2><ul>
+<li><b>Conta AutoPost (opcional):</b> e-mail, nome de usuário e senha (a senha é guardada apenas como hash pelo provedor de login).</li>
+<li><b>Tokens de acesso</b> fornecidos pelo YouTube (Google), Instagram (Meta) e TikTok quando você conecta uma conta.</li>
+<li><b>Informações básicas do perfil</b> (nome do canal ou usuário e identificador da conta), para mostrar quais contas estão conectadas.</li>
+<li><b>Conteúdo que você escolhe publicar</b>: vídeo, fotos, capa, título, descrição/legenda, comentário e opções de publicação.</li>
+<li><b>Métricas dos seus vídeos</b> (visualizações, curtidas, comentários, compartilhamentos, salvamentos, alcance e retenção), lidas das APIs das redes.</li>
+<li><b>Preferências</b>: apelidos das contas, modelos de legenda/hashtags/comentário, idioma e tema.</li>
+<li><b>Relatórios de erro</b>: quando o app falha, um texto técnico do erro (versão do app e sistema), sem vídeos, senhas ou tokens.</li>
+</ul>
+
+<h2>2. Onde os dados ficam</h2>
+<p><b>No seu aparelho:</b> contas conectadas, fila local e preferências ficam no seu computador ou celular. No Windows, os tokens são protegidos pela criptografia do próprio Windows (DPAPI).</p>
+<p><b>Na nuvem do AutoPost (só se você entrar numa conta AutoPost):</b> os dados ficam em um banco de dados e armazenamento hospedados pela Supabase.</p><ul>
+<li><b>Sincronização entre PC e celular:</b> contas, apelidos e preferências são enviados <b>criptografados com a sua senha</b> antes de sair do aparelho; o servidor não consegue lê-los.</li>
+<li><b>Agendamento na nuvem:</b> para publicar no horário marcado mesmo com o PC e o celular desligados, o vídeo/fotos/capa e os textos ficam guardados temporariamente num armazenamento privado e são <b>apagados automaticamente</b> depois da publicação (ou em até 3 dias). Para isso, os tokens das contas conectadas são guardados no servidor <b>criptografados (AES-256-GCM)</b> com uma chave que só o servidor possui, e usados apenas para publicar o que você agendou e coletar métricas.</li>
+<li><b>Métricas:</b> a nuvem coleta as métricas dos seus vídeos a cada 6 horas para mostrar análises e sugerir os melhores horários de postagem.</li>
+<li><b>Avisos:</b> mensagens de “postado” ou “erro” ficam na sua conta para aparecerem no app.</li>
+</ul>
+<p><b>Notificações no celular (opcional):</b> se você ativar, os avisos são enviados pelo serviço público ntfy.sh para um canal com código aleatório só seu. A mensagem contém apenas o título do post, a rede e o link.</p>
+<p>O AutoPost <b>não vende, não aluga e não compartilha</b> seus dados com terceiros para publicidade. Os vídeos e textos são enviados apenas para as plataformas que você escolher.</p>
+
+<h2>3. Para que usamos</h2>
+<p>Exclusivamente para: publicar o conteúdo que você escolheu nas contas que você conectou (agora ou no horário agendado); publicar, apagar ou ocultar comentários quando você pedir; mostrar seus vídeos e métricas; sincronizar suas configurações entre aparelhos; avisar o resultado das publicações; e corrigir falhas do app.</p>
+
+<h2>4. Prestadores de serviço</h2>
+<p>Supabase (banco de dados, login, armazenamento e funções do servidor) e ntfy.sh (só se você ativar as notificações). O e-mail de recuperação de senha é enviado pelo Gmail.</p>
+
+<h2>5. Uso de dados do Google</h2>
+<p>O uso e a transferência de informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. O AutoPost usa os Serviços de API do YouTube; ao usá-lo você também concorda com os <a href="https://www.youtube.com/t/terms">Termos de Serviço do YouTube</a> e a <a href="https://policies.google.com/privacy">Política de Privacidade do Google</a>.</p>
+
+<h2>6. Por quanto tempo guardamos</h2>
+<p>Arquivos agendados: até a publicação (no máximo 3 dias). Tokens e métricas na nuvem: enquanto a conta estiver conectada. Relatórios de erro: até 90 dias. Dados da conta AutoPost: até você pedir a exclusão.</p>
+
+<h2>7. Como apagar seus dados</h2>
+<p>Na aba <b>Contas</b>, toque/clique em <b>Remover</b> para apagar os tokens de uma conta do aparelho e da nuvem. Postagens agendadas na nuvem podem ser canceladas na <b>Fila</b> (os arquivos são apagados). Você também pode revogar o acesso a qualquer momento em: <a href="https://myaccount.google.com/permissions">Google</a>, nas configurações de apps e sites do Instagram/Facebook e nas configurações de apps autorizados do TikTok. Desinstalar o app apaga os dados locais. Para apagar a conta AutoPost e todos os dados da nuvem, envie um e-mail para o contato abaixo com o assunto “Excluir meus dados” — a exclusão é feita em até 30 dias.</p>
+
+<h2>8. Contato</h2><p>Dúvidas sobre privacidade: <a href="mailto:nelsoneto.2208@gmail.com">nelsoneto.2208@gmail.com</a>.</p>
+</section>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1><p><em>Last updated: December 13, 2026</em></p>
+<p>This policy explains how AutoPost (an app for Windows and Android) handles data when used to publish and track content on YouTube, Instagram and TikTok.</p>
+
+<h2>1. Data we use</h2><ul>
+<li><b>AutoPost account (optional):</b> email, username and password (the password is stored only as a hash by the login provider).</li>
+<li><b>Access tokens</b> provided by YouTube (Google), Instagram (Meta) and TikTok when you connect an account.</li>
+<li><b>Basic profile information</b> (channel or username and account ID), to show which accounts are connected.</li>
+<li><b>Content you choose to publish</b>: video, photos, cover, title, description/caption, comment and publishing options.</li>
+<li><b>Metrics of your videos</b> (views, likes, comments, shares, saves, reach and retention), read from the networks' APIs.</li>
+<li><b>Preferences</b>: account nicknames, caption/hashtag/comment templates, language and theme.</li>
+<li><b>Error reports</b>: when the app fails, a technical error text (app version and system), with no videos, passwords or tokens.</li>
+</ul>
+
+<h2>2. Where data is stored</h2>
+<p><b>On your device:</b> connected accounts, the local queue and preferences stay on your computer or phone. On Windows, tokens are protected by Windows' own encryption (DPAPI).</p>
+<p><b>In the AutoPost cloud (only if you sign in to an AutoPost account):</b> data is kept in a database and storage hosted by Supabase.</p><ul>
+<li><b>Sync between PC and phone:</b> accounts, nicknames and preferences are <b>encrypted with your password</b> before leaving the device; the server cannot read them.</li>
+<li><b>Cloud scheduling:</b> to publish at the scheduled time even with the PC and phone off, the video/photos/cover and texts are stored temporarily in private storage and <b>deleted automatically</b> after publishing (or within 3 days). For this, the tokens of the connected accounts are stored on the server <b>encrypted (AES-256-GCM)</b> with a key only the server has, and used only to publish what you scheduled and to collect metrics.</li>
+<li><b>Metrics:</b> the cloud collects your videos' metrics every 6 hours to show analytics and suggest the best posting times.</li>
+<li><b>Notices:</b> “posted” or “error” messages are kept in your account so they show up in the app.</li>
+</ul>
+<p><b>Phone notifications (optional):</b> if you turn them on, notices are sent through the public ntfy.sh service to a channel with a random code that only you have. The message contains only the post title, the network and the link.</p>
+<p>AutoPost <b>does not sell, rent or share</b> your data with third parties for advertising. Videos and texts are sent only to the platforms you choose.</p>
+
+<h2>3. What we use it for</h2>
+<p>Only to: publish the content you chose to the accounts you connected (now or at the scheduled time); post, delete or hide comments when you ask; show your videos and metrics; sync your settings between devices; notify you of publishing results; and fix app failures.</p>
+
+<h2>4. Service providers</h2>
+<p>Supabase (database, login, storage and server functions) and ntfy.sh (only if you turn on notifications). Password recovery emails are sent through Gmail.</p>
+
+<h2>5. Use of Google data</h2>
+<p>AutoPost's use and transfer of information received from Google APIs adheres to the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements. AutoPost uses the YouTube API Services; by using it you also agree to the <a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+<h2>6. How long we keep data</h2>
+<p>Scheduled files: until published (at most 3 days). Tokens and metrics in the cloud: while the account stays connected. Error reports: up to 90 days. AutoPost account data: until you ask for deletion.</p>
+
+<h2>7. How to delete your data</h2>
+<p>In the <b>Accounts</b> tab, tap/click <b>Remove</b> to delete an account's tokens from the device and the cloud. Posts scheduled in the cloud can be cancelled in the <b>Queue</b> (the files are deleted). You can also revoke access at any time in: <a href="https://myaccount.google.com/permissions">Google</a>, Instagram/Facebook apps and websites settings, and TikTok authorized apps settings. Uninstalling the app deletes local data. To delete your AutoPost account and all cloud data, email the contact below with the subject “Delete my data” — deletion is completed within 30 days.</p>
+
+<h2>8. Contact</h2><p>Privacy questions: <a href="mailto:nelsoneto.2208@gmail.com">nelsoneto.2208@gmail.com</a>.</p>
+</section>
+
+<footer>AutoPost · CNPJ 66.236.250/0001-33 · Contato / Contact: <a href="mailto:nelsoneto.2208@gmail.com">nelsoneto.2208@gmail.com</a> ·
+<a href="index.html">Início / Home</a> · <a href="privacidade.html">Privacidade / Privacy</a> · <a href="termos.html">Termos / Terms</a></footer></body></html>
